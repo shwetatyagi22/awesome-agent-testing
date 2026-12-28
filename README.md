@@ -44,6 +44,7 @@ General-purpose frameworks for writing and running evals against agents and LLM 
 
 Agent-specific evaluators that score the *path*, not just the final answer.
 
+- [agentest](https://github.com/srpadmanabhuni/agentest) - pytest for AI Agents: offline tests of what your agent's tool calls and traces did.
 - [agentevals](https://github.com/langchain-ai/agentevals) - Ready-made evaluators focused squarely on agent trajectories (Python & TypeScript). MIT.
 - [Berkeley Function-Calling Leaderboard (BFCL)](https://github.com/ShishirPatil/gorilla) - The de facto standard for function-calling, using AST-based evaluation across single-turn, parallel, multi-turn, and agentic scenarios.
 - [τ²-bench / tau2-bench](https://github.com/sierra-research/tau2-bench) - Benchmark for tool-agent-user interaction in realistic, multi-turn conversational tasks (the maintained successor to the original τ-bench).
